@@ -1,0 +1,6 @@
+{
+  "name": "PWA App & Website Builder",
+  "description": "An interactive AI-powered Progressive Web App (PWA) and professional landing website builder, featuring complete custom code files, visual file explorers, live dual-screen real-time preview iframes, templates, and full ZIP exporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
